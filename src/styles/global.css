@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+   Since Tailwind is loaded via CDN in index.html for this specific output format, 
+   this file serves as a placeholder for any custom CSS if a build process were added later.
+   Currently, styles are handled in index.html <style> or utility classes.
+*/
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a;
+}
